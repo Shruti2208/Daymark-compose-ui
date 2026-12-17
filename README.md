@@ -2,6 +2,10 @@
 
 Daymark is a sample Android life dashboard built with Kotlin, Jetpack Compose, and Material 3. It brings daily habits, weekly progress, places, and journal entries together in one app.
 
+## Browser version
+
+[Open Daymark on GitHub Pages](https://shruti2208.github.io/Daymark-compose-ui/). Check habits, save places, and edit a journal with the sample data. Changes are stored in the browser. The original Android screenshots are available under **Profile → About Daymark**.
+
 ## Screenshots
 
 | Today | Habits | Explore |

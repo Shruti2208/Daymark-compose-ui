@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Daymark is a daily dashboard for habits, places and journal entries.">
+  <meta name="theme-color" content="#f7f0e6">
+  <title>Daymark</title>
+  <link rel="stylesheet" href="./style.css">
+  <script type="module" src="./app.js"></script>
+</head>
+<body>
+  <div class="shell">
+    <aside class="rail">
+      <a class="brand" href="#today"><span aria-hidden="true">☀</span> Daymark</a>
+      <nav id="navigation" aria-label="Main navigation"></nav>
+    </aside>
+    <main id="view" tabindex="-1"></main>
+  </div>
+  <dialog id="dialog" aria-labelledby="dialog-title">
+    <header class="row"><h2 id="dialog-title"></h2><button class="icon-button" type="button" id="close-dialog" aria-label="Close dialog">×</button></header>
+    <div id="dialog-body"></div>
+  </dialog>
+  <div id="status" role="status"></div>
+  <noscript>Daymark needs JavaScript to track habits, save places and edit journal entries.</noscript>
+</body>
+</html>
